@@ -1,0 +1,16 @@
+# Rust
+target/
+Cargo.lock
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,13 @@
+services:
+  submerge:
+    image: submerge:latest
+    container_name: submerge
+    restart: unless-stopped
+    ports:
+      - "7878:7878"
+    volumes:
+      # Mount your local ~/.submerge into the container.
+      # Make sure config.yaml has:  host: "0.0.0.0"
+      - ${SUBMERGE_CONFIG_DIR:-~/.submerge}:/home/submerge/.submerge
+    environment:
+      - RUST_LOG=submerge=info
